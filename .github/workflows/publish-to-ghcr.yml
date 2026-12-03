@@ -22,7 +22,7 @@ jobs:
     env:
       IMAGE_SUFFIX: kome
     steps:
-      - name: ⬇️ Checkout Repository
+      - name: Emir Checkout Repository
         uses: actions/checkout@v4
 
       - name: 🧭 Set image metadata
